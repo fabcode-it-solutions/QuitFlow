@@ -8,6 +8,8 @@ import json
 import re
 from pathlib import Path
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 ASSET_CHANGELOGS = ROOT / "assets" / "changelogs"
 PLAY_METADATA = ROOT / "fastlane" / "metadata" / "android"
