@@ -127,3 +127,7 @@ dependencies {
     implementation("androidx.work:work-runtime-ktx:2.7.0")
     implementation(kotlin("stdlib-jdk8"))
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named("preBuild") { dependsOn(rootProject.tasks.named("startApi")) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
